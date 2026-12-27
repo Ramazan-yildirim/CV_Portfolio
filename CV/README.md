@@ -14,6 +14,7 @@ Yapay zeka, NLP ve LLM tabanlı uygulamalar ile full-stack web geliştirmeye oda
 ## 📌 Öne Çıkanlar
 
 ### Deneyim
+*   **Dijital Diş Dünyası:** Kurucu ortak ve yazılım geliştirici; Vue.js, Laravel ve MySQL ile aktif web platformu geliştirme (23 Oca 2026 - Devam Ediyor).
 *   **RKSOFT:** Python, Hugging Face Transformers, BERTurk ve WikiANN ile Türkçe NER modeli eğitimi; Precision, Recall, F1 değerlendirmeleri, hata analizi ve ChromaDB tabanlı vektör arama çalışmaları.
 *   **Burdur Mehmet Akif Ersoy Üniversitesi:** Laboratuvar bilgisayarlarında bakım, onarım, arıza tespiti ve teknik destek.
 *   **Acun Medya Akademi:** Git/GitHub, Jira, Docker ve CI/CD iş akışları.
@@ -21,7 +22,6 @@ Yapay zeka, NLP ve LLM tabanlı uygulamalar ile full-stack web geliştirmeye oda
 
 ### Projeler
 *   **TEKNOFEST Otonom Su Altı Aracı (AUV):** Sistem tasarımı araştırması; kontrol mimarisi, sensör/donanım ve Python tabanlı yazılım yaklaşımının planlanması.
-*   **Dijital Diş Dünyası:** Vue.js, Laravel ve MySQL ile geliştirilen aktif full-stack web platformu.
 
 ### Teknik Yetkinlikler
 *   **Programlama:** Python, C++, JavaScript/TypeScript, SQL, Bash.

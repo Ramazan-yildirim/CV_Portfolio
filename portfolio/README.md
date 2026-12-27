@@ -10,12 +10,14 @@ Eğitim hayatım ve kariyerim boyunca geliştirdiğim projelerin, katıldığım
 
 > **Mobil kullanım:** Doğrudan indirme bağlantısı GitHub'ın PDF önizleme sayfasını atlar. Gerekirse bağlantıya basılı tutup harici tarayıcıda açın.
 
+## 💼 Deneyim
+*   **Dijital Diş Dünyası — Kurucu Ortak ve Yazılım Geliştirici (23 Oca 2026 - Devam Ediyor):** Vue.js, Laravel ve MySQL tabanlı aktif web platformu: https://dijitaldisdunyasi.com/.
+
 ## 🚀 Projeler Listesi
 Bu portfolyoda yer alan bazı projeler:
 
 1.  **TEKNOFEST Otonom Su Altı Aracı (AUV):** Sistem tasarımı araştırması; kontrol mimarisi, sensör/donanım ve Python tabanlı yazılım yaklaşımının planlanması.
-2.  **Dijital Diş Dünyası:** Vue.js, Laravel ve MySQL tabanlı aktif full-stack web platformu: https://dijitaldisdunyasi.com/.
-3.  **Otomatik LaTeX CV Oluşturucu:** Docker ve CI/CD süreçlerini içeren otomatik dokümantasyon projesi.
+2.  **Otomatik LaTeX CV Oluşturucu:** Docker ve CI/CD süreçlerini içeren otomatik dokümantasyon projesi.
 
 ## 👁️ Önizleme
 

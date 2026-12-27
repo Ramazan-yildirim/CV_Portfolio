@@ -15,8 +15,8 @@ Bu repository, **LaTeX** tabanlı Özgeçmiş (CV) ve Portfolyo projelerinin kay
 ## Güncel İçerik Özeti
 
 *   **Profil:** Yapay zeka, NLP ve LLM tabanlı uygulamalar ile full-stack web geliştirmeye odaklanan Bilgisayar Mühendisliği öğrencisi.
-*   **Deneyim:** RKSOFT'ta BERTurk ve WikiANN ile Türkçe NER modeli eğitimi/değerlendirmesi ve ChromaDB tabanlı vektör arama; teknik servis, geliştirme araçları ve robotik topluluğu liderliği deneyimleri.
-*   **Projeler:** Tasarım ve planlama aşamasındaki TEKNOFEST AUV çalışması ile Vue.js, Laravel ve MySQL tabanlı Dijital Diş Dünyası web platformu.
+*   **Deneyim:** Dijital Diş Dünyası'nda kurucu ortak ve yazılım geliştirici (Vue.js, Laravel, MySQL; 23 Oca 2026 - Devam Ediyor); RKSOFT'ta BERTurk ve WikiANN ile Türkçe NER modeli eğitimi/değerlendirmesi ve ChromaDB tabanlı vektör arama; teknik servis, geliştirme araçları ve robotik topluluğu liderliği deneyimleri.
+*   **Projeler:** Tasarım ve planlama aşamasındaki TEKNOFEST AUV çalışması.
 *   **Teknik Yetenekler:** Python, C++, JavaScript/TypeScript, SQL, Bash; Laravel, Vue.js, Hugging Face Transformers; PostgreSQL, MySQL, ChromaDB; Docker, Git/GitHub ve Linux.
 *   **Yabancı Dil:** İngilizce — Temel Seviye (A2).
 
